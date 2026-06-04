@@ -1,0 +1,13 @@
+{
+  "mac": {
+    "version": "1.12.0",
+    "url": "https://github.com/SuyashBajpai06/bridge/releases/download/v1.12.0/Bridge-1.12.0-Release.dmg",
+    "notes": "Bridge 1.12.0 — Pro (Messages, Calls, Notifications) via LemonSqueezy, 7-day free trial, in-app updates, refreshed app icon."
+  },
+  "android": {
+    "versionCode": 26,
+    "version": "1.12.0",
+    "url": "https://github.com/SuyashBajpai06/bridge/releases/download/v1.12.0/Bridge-1.12.0-Release.apk",
+    "notes": "Bridge 1.12.0 — Pro (Messages, Calls, Notifications) via LemonSqueezy, 7-day free trial, in-app updates, refreshed app icon."
+  }
+}
